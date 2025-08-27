@@ -5,24 +5,17 @@ This wiki provides comprehensive documentation for the Auto AnimTree Creator plu
 ## Quick Navigation
 
 ### Getting Started
-- [[Installation Guide](https://claude.ai/chat/Installation-Guide)](Installation-Guide) - Download and install the plugin
-- [[Basic Setup](https://claude.ai/chat/Basic-Setup)](Basic-Setup) - Prepare your character scene
-- [[Quick Start Tutorial](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial) - Complete walkthrough from start to finish
+- [[Installation Guide](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Installation-Guide)](Installation-Guide) - Download and install the plugin
+- [[Basic Setup](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Basic-Setup)](Basic-Setup) - Prepare your character scene
+- [[Quick Start Tutorial](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Quick-Start-Tutorial)](Quick-Start-Tutorial) - Complete walkthrough from start to finish
 
 ### Core Features
-- [[Using the Plugin Interface](https://claude.ai/chat/Plugin-Interface)](Plugin-Interface) - Navigate the Auto AnimTree dialog
-- [[Animation Selection](https://claude.ai/chat/Animation-Selection)](Animation-Selection) - Choose and configure your animations
-- [[Input Action Generator](https://claude.ai/chat/Input-Action-Generator)](Input-Action-Generator) - Auto-generate input controls
-
-### Generated Content
-- [[Understanding AnimationTree](https://claude.ai/chat/Understanding-AnimationTree)](Understanding-AnimationTree) - Explore the generated state machine
-- [[Player Controller Script](https://claude.ai/chat/Player-Controller-Script)](Player-Controller-Script) - Use the generated controller
-- [[Customization Guide](https://claude.ai/chat/Customization-Guide)](Customization-Guide) - Modify the generated system
+- [[Using the Plugin Interface](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Plugin-Interface-Guide)](Plugin-Interface) - Navigate the Auto AnimTree dialog
 
 ### Advanced Topics
-- [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) - Solve common issues
+- [[Troubleshooting](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Troubleshooting-Guide)](Troubleshooting) - Solve common issues
 - [[Best Practices](https://claude.ai/chat/Best-Practices)](Best-Practices) - Tips for optimal results
-- [[FAQ](https://claude.ai/chat/FAQ)](FAQ) - Frequently asked questions
+- [[FAQ](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/FAQ)](FAQ) - Frequently asked questions
 
 ## Overview
 
@@ -55,10 +48,10 @@ Auto AnimTree Creator automates the complex process of setting up character anim
 ## Support
 
 If you need help or encounter issues:
-- Check the [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) page
-- Review [[Common Issues](https://claude.ai/chat/FAQ#common-issues)](FAQ#common-issues)
+- Check the [[Troubleshooting](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Troubleshooting-Guide)](Troubleshooting) page
+- Review [[Common Issues](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/FAQ#common-issues)](FAQ#common-issues)
 - Report bugs on the GitHub repository
 
 ---
 
-**Ready to get started?** Begin with the [[Installation Guide](https://claude.ai/chat/Installation-Guide)](Installation-Guide) or jump straight to the [[Quick Start Tutorial](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial) if you already have the plugin installed.
+**Ready to get started?** Begin with the [[Installation Guide](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Installation-Guide)](Installation-Guide) or jump straight to the [[Quick Start Tutorial](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Quick-Start-Tutorial)](Quick-Start-Tutorial) if you already have the plugin installed.
