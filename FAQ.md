@@ -67,8 +67,3 @@ Here are answers to the most common questions about the Auto AnimTree Creator pl
 
 ### Q: How many animations can the system handle?
 **A:** The system scales well with any reasonable number of animations. More animations mean more states in the state machine, but this doesn't significantly impact performance.
-
-## Customization Questions
-
-### Q: Can I adjust transition times between animations?
-**A:** Yes, you can modify transition times in the
