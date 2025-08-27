@@ -5,17 +5,17 @@ This wiki provides comprehensive documentation for the Auto AnimTree Creator plu
 ## Quick Navigation
 
 ### Getting Started
-- [[Installation Guide](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Installation-Guide)](Installation-Guide) - Download and install the plugin
-- [[Basic Setup](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Basic-Setup)](Basic-Setup) - Prepare your character scene
-- [[Quick Start Tutorial](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Quick-Start-Tutorial)](Quick-Start-Tutorial) - Complete walkthrough from start to finish
+- [[Installation Guide](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Installation-Guide)] - Download and install the plugin
+- [[Basic Setup](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Basic-Setup)] - Prepare your character scene
+- [[Quick Start Tutorial](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Quick-Start-Tutorial)] - Complete walkthrough from start to finish
 
 ### Core Features
-- [[Using the Plugin Interface](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Plugin-Interface-Guide)](Plugin-Interface) - Navigate the Auto AnimTree dialog
+- [[Using the Plugin Interface](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Plugin-Interface-Guide)] - Navigate the Auto AnimTree dialog
 
 ### Advanced Topics
-- [[Troubleshooting](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Troubleshooting-Guide)](Troubleshooting) - Solve common issues
-- [[Best Practices](https://claude.ai/chat/Best-Practices)](Best-Practices) - Tips for optimal results
-- [[FAQ](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/FAQ)](FAQ) - Frequently asked questions
+- [[Troubleshooting](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Troubleshooting-Guide)] - Solve common issues
+- [[Best Practices](https://claude.ai/chat/Best-Practices)] - Tips for optimal results
+- [[FAQ](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/FAQ)] - Frequently asked questions
 
 ## Overview
 
@@ -54,4 +54,4 @@ If you need help or encounter issues:
 
 ---
 
-**Ready to get started?** Begin with the [[Installation Guide](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Installation-Guide)](Installation-Guide) or jump straight to the [[Quick Start Tutorial](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Quick-Start-Tutorial)](Quick-Start-Tutorial) if you already have the plugin installed.
+**Ready to get started?** Begin with the [[Installation Guide](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Installation-Guide)] or jump straight to the [[Quick Start Tutorial](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Quick-Start-Tutorial)] if you already have the plugin installed.
