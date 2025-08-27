@@ -146,15 +146,10 @@ If you prefer to use your own controller script instead of the generated one:
 
 You now have a fully functional character with professional-grade animation system. Your character is ready to use in your game immediately!
 
-## Next Steps
-
-- [[Customize the Controller](https://claude.ai/chat/Player-Controller-Script)](Player-Controller-Script) to modify movement parameters
-- [[Understand the AnimationTree](https://claude.ai/chat/Understanding-AnimationTree)](Understanding-AnimationTree) to see how it works
-- [[Add More Animations](https://claude.ai/chat/Animation-Selection)](Animation-Selection) by re-running the plugin
 
 ## Troubleshooting
 
 If something doesn't work:
-- Check the [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) page
+- Check the [[Troubleshooting](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Troubleshooting-Guide)] page
 - Verify all steps were followed correctly
 - Make sure input actions were generated and project was reloaded
