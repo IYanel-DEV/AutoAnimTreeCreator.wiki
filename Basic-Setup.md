@@ -95,4 +95,4 @@ Before using the plugin, verify:
 
 ## Next Steps
 
-Once your scene is properly set up, you're ready for the [[Quick Start Tutorial](https://claude.ai/chat/Quick-Start-Tutorial)](Quick-Start-Tutorial) to use the plugin!
+Once your scene is properly set up, you're ready for the [[Quick Start Tutorial](https://github.com/IYanel-DEV/AutoAnimTreeCreator/wiki/Quick-Start-Tutorial)] to use the plugin!
